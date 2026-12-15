@@ -1,0 +1,39 @@
+# Vivado project and run outputs
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.gen/
+*.srcs/
+*.xpr
+.Xil/
+NA/
+
+# Vivado logs and journals
+*.jou
+*.log
+*.str
+webtalk*
+vivado_pid*.zip
+usage_statistics_webtalk.*
+
+# Build artifacts
+*.bit
+*.bin
+*.ltx
+*.dcp
+
+# Simulation outputs
+*.vcd
+*.wdb
+*.fst
+a.out
+xsim.dir/
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
